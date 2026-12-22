@@ -13,7 +13,7 @@
   <Category>Productivity: Tools:Utilities</Category>
   <WebUI>http://[IP]:[PORT:80]</WebUI>
   <TemplateURL>https://raw.githubusercontent.com/untraceablez/unraid-apps/main/uvdesk.xml</TemplateURL>
-  <Icon>https://yt3.googleusercontent.com/ytc/AL5GRJUffl2H80R11YincESU0WpqXTBIHekmY_B6cRN6Ng=s900-c-k-c0x00ffffff-no-rj</Icon>
+  <Icon>https://raw.githubusercontent.com/untraceablez/unraid-apps/main/images/uvdesk-icon.jpg</Icon>
   <ExtraParams/>
   <PostArgs>tail -f /dev/null</PostArgs>
   <CPUset/>
